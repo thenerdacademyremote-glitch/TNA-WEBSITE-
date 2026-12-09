@@ -15,6 +15,5 @@ Reemplaza estos 3 valores antes de subir el sitio:
    Si no la pones, el formulario no envía los datos a ningún lado.
 
 Pendientes de contenido:
-- Videos de los casos de éxito: pega los enlaces de YouTube en la lista CASES (al final de index.html).
-- terminos.html todavía habla de "mentoría" y "mentor". Conviene que un abogado lo revise cuando la empresa esté constituida.
-- privacidad.html: agrega el correo o número de la "línea de atención".
+- Casos de éxito: la sección se quitó hasta tener casos reales. Para volver a ponerla, pide que se restaure.
+- Términos y Privacidad ya identifican a THE NERD ACADEMY LLC (New Mexico). Conviene que un abogado de EE. UU. los revise.
