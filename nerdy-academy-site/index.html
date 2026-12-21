@@ -802,13 +802,13 @@ body.consent-open .m-cta{display:none}
         <p class="form-err" id="form-err" data-i18n-skip role="alert" aria-live="assertive"></p>
         <button class="btn btn-red on-light" type="submit">Quiero empezar el programa</button>
         <p class="form-note">Toma menos de un minuto.</p>
-        <!-- ANTES DEL LANZAMIENTO: conecta este formulario al CRM. Hoy solo valida y muestra la confirmación; no envía nada. -->
+        <!-- Las solicitudes se envían a FORM_ENDPOINT (ver el script al final de la página). -->
       </div>
       <div id="form-done" hidden style="grid-column: 1/-1">
         <div class="done">
           <span class="seal red" style="width: 96px; height: 96px"><svg viewBox="0 0 64 64" aria-hidden="true" style="width: 60px; height: 60px; stroke: none"><g transform="translate(2.4 0)" fill="none" stroke-linecap="round"><circle cx="18" cy="32" r="11" stroke="#EFE6D2" stroke-width="4.4"></circle><circle cx="46" cy="32" r="11" stroke="#EFE6D2" stroke-width="4.4"></circle><path d="M29.2 30.6Q32 27.6 34.8 30.6M7 29.5L1.5 33M57 29.5L52 21.5" stroke="#EFE6D2" stroke-width="3.6"></path></g></svg></span>
           <h3>Solicitud lista, <span id="done-name" data-i18n-skip></span>.</h3>
-          <p>Esto es una demostración, así que no se envió nada. Cuando el formulario esté conectado, solicitudes como esta le llegarán directo a la academia.</p>
+          <p>Recibimos tu solicitud. Revisaremos tu perfil profesional y te contactaremos con todos los detalles.</p>
           <a class="btn btn-red on-light" href="#crear-cuenta">Crear mi cuenta</a>
         </div>
       </div>
@@ -936,7 +936,7 @@ body.consent-open .m-cta{display:none}
     "Sí, y busco un cambio":"Yes, and I'm looking for a change",
     "¿Algo más que debamos saber?":"Anything else we should know?",
     "Solicitud lista,":"Request ready,",
-    "Esto es una demostración, así que no se envió nada. Cuando el formulario esté conectado, solicitudes como esta le llegarán directo a la academia.":"This is a demo, so nothing was sent. Once the form is connected, requests like this one go straight to the academy.",
+    "Recibimos tu solicitud. Revisaremos tu perfil profesional y te contactaremos con todos los detalles.":"We received your application. We'll review your professional profile and contact you with all the details.",
     "Crear mi cuenta":"Create my account",
     "Mentoría y formación para personas que quieren trabajar de forma remota.":"Mentorship and training for people who want to work remotely.",
     "El conocimiento es tu superpoder.":"Knowledge is your superpower.",
