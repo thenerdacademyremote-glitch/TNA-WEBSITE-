@@ -1,7 +1,3 @@
-# ANTES DE PUBLICAR: reemplaza https://www.thenerdacademyremote.com por la URL real del sitio.
-# Nota: los buscadores solo leen robots.txt en la raíz del dominio. En una URL de proyecto
-# de GitHub Pages (usuario.github.io/repo) este archivo no se lee; funciona con un dominio
-# propio o con el repositorio usuario.github.io.
 User-agent: *
 Allow: /
 
