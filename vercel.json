@@ -4,6 +4,11 @@
       "source": "/portafolios/:path*",
       "destination": "/",
       "permanent": false
+    },
+    {
+      "source": "/player2/:path*",
+      "destination": "/",
+      "permanent": false
     }
   ],
   "rewrites": [
