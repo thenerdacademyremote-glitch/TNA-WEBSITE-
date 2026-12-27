@@ -1,6 +1,19 @@
 {
+  "redirects": [
+    {
+      "source": "/portafolios/:path*",
+      "destination": "/",
+      "permanent": false
+    }
+  ],
   "rewrites": [
-    { "source": "/", "destination": "/nerdy-academy-site/index.html" },
-    { "source": "/:path*", "destination": "/nerdy-academy-site/:path*" }
+    {
+      "source": "/",
+      "destination": "/nerdy-academy-site/index.html"
+    },
+    {
+      "source": "/:path*",
+      "destination": "/nerdy-academy-site/:path*"
+    }
   ]
 }
